@@ -22,6 +22,8 @@ Lumen, le ray tracing matériel et les Virtual Shadow Maps rendent la lumière i
 
 Sous Windows 64 bits avec DirectX 12, prévoyez 10 Go libres en plus du ZIP. Extrayez tout le contenu sur un disque NTFS ou exFAT, dans un dossier accessible en écriture. Ouvrez `Lille-Portable-69` et lancez `Lille-Souviens-toi.exe`. Conservez le dossier `Profil` pour vos réglages et sauvegardes.
 
+Microsoft Defender a analysé l’archive ZIP de 8,94 Go le 20 décembre 2026 et n’a détecté aucune menace.
+
 [![VirusTotal : 0 détection sur 68 pour l’exécutable principal](virustotal.svg)](https://www.virustotal.com/gui/file/9a95a6b815e9c1d75c9e60b4ddb8e0720c22ef28652de7c1b022e141a2e28c96) Exécutable principal · [Vérifier le ZIP sous Windows](VERIFICATION.md)
 
 ## Partager
