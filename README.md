@@ -4,32 +4,25 @@
 
 [![La Grand’Place au lever du jour](https://bayrondesign.com/visitez-lille-en-3d/fantasy-gallery/69-matin.webp)](https://bayrondesign.com/visitez-lille-en-3d/#experience-windows)
 
-L’aventure commence dans le Royaume oublié, un Lille post-apocalyptique. Retrouvez les photographies dispersées dans la ville pour ouvrir le portail. De l’autre côté, flânez dans le Lille d’aujourd’hui, de la Grand’Place aux galeries de la Vieille Bourse.
-
 **[Télécharger sur le site officiel de BayronDesign](https://bayrondesign.com/visitez-lille-en-3d/#experience-windows)** · [Versions](https://github.com/Bayrondalord/Lille-en-3D-UE-5.9/releases) · [Signaler un problème](https://github.com/Bayrondalord/Lille-en-3D-UE-5.9/issues)
 
-## Vérifier l’édition portable 69
+## Du Royaume oublié à la Grand’Place
 
-Le ZIP de 8 940 711 578 octets est distribué sur **bayrondesign.com**. Ce dépôt public contient la documentation et les empreintes de contrôle. Aucun exécutable ni code du jeu n’y est publié.
+« Lille, souviens-toi » commence dans le Royaume oublié, une version post-apocalyptique de Lille. Partez à la recherche des photographies dispersées dans la ville. Une fois les photos réunies, le portail s’ouvre.
 
-1. Avant extraction, ouvrez PowerShell dans le dossier du téléchargement.
-2. Exécutez la commande suivante et comparez les 64 caractères avec [SHA256SUMS.txt](SHA256SUMS.txt). La casse est sans importance.
+Franchissez-le pour retrouver le Lille d’aujourd’hui. Vous pouvez alors flâner librement sur la Grand’Place, passer sous les arcades de la Vieille Bourse et voir les lumières de la ville se refléter sur les pavés à la nuit tombée.
 
-```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Lille-Souviens-toi-Portable-x64.zip
-```
+## Reconstituer Lille en 3D
 
-```text
-723b1e9356a70d536f807095aa7b21cd3e326eb0c72734b61b5b048a7d0ca3a4
-```
+La photogrammétrie et la modélisation sous Blender ont permis de reconstituer les bâtiments. Dans Unreal Engine 5.9, Nanite restitue les détails de l’architecture et les matériaux PBR donnent leur texture aux briques, à la pierre et au métal.
 
-Si l’empreinte diffère, ne lancez pas le jeu. Téléchargez une nouvelle copie depuis le site officiel. Une empreinte identique confirme que le fichier correspond à cette édition.
-
-Le 20 décembre 2026, Microsoft Defender n’a signalé aucune menace lors de l’analyse du ZIP. Ce contrôle ne garantit pas l’absence de risque. Les deux exécutables de cette édition ne sont pas signés numériquement. Gardez les protections de Windows actives. En cas d’alerte, interrompez le lancement et [contactez BayronDesign](mailto:BayronDesign@gmail.com).
+Lumen, le ray tracing matériel et les Virtual Shadow Maps rendent la lumière indirecte, les reflets et les ombres. L’exposition s’adapte au passage de la place aux galeries. Sur les cartes compatibles, NVIDIA DLSS améliore la fluidité.
 
 ## Jouer
 
 Sous Windows 64 bits avec DirectX 12, prévoyez 10 Go libres en plus du ZIP. Extrayez tout le contenu sur un disque NTFS ou exFAT, dans un dossier accessible en écriture. Ouvrez `Lille-Portable-69` et lancez `Lille-Souviens-toi.exe`. Conservez le dossier `Profil` pour vos réglages et sauvegardes.
+
+[![VirusTotal : 0 détection sur 68 pour l’exécutable principal](virustotal.svg)](https://www.virustotal.com/gui/file/9a95a6b815e9c1d75c9e60b4ddb8e0720c22ef28652de7c1b022e141a2e28c96) Exécutable principal · [Vérifier le ZIP sous Windows](VERIFICATION.md)
 
 ## Partager
 

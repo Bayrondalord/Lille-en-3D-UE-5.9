@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="24" role="img" aria-label="VirusTotal : 0 détection sur 68">
+  <path fill="#32353c" d="M0 0h80v24H0z"/>
+  <path fill="#126048" d="M80 0h54v24H80z"/>
+  <g fill="white" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="40" y="16">VirusTotal</text>
+    <text x="107" y="16" font-weight="bold">0 / 68</text>
+  </g>
+</svg>
