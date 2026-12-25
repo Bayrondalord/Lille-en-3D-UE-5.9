@@ -37,11 +37,11 @@ Lumen, le ray tracing matériel et les Virtual Shadow Maps rendent la lumière i
 
 ## Jouer
 
-Sous Windows 64 bits avec DirectX 12, prévoyez 10 Go libres en plus du ZIP. Extrayez tout le contenu sur un disque NTFS ou exFAT, dans un dossier accessible en écriture. Ouvrez `Lille-Portable-75` et lancez `Lille-Souviens-toi.exe`. Conservez le dossier `Profil` pour vos réglages et sauvegardes.
+Sous Windows 64 bits avec DirectX 12, prévoyez 10 Go libres en plus du ZIP. Extrayez tout le contenu sur un disque NTFS ou exFAT, dans un dossier accessible en écriture. Ouvrez `Lille-Portable-79` et double-cliquez sur le raccourci `JOUER - Lille, souviens-toi`. Pour reprendre une partie, sauvegardez votre ancien dossier `Profil`, puis copiez-le à côté du raccourci avant le premier démarrage.
 
-Microsoft Defender a analysé l’archive ZIP de 8,96 Go le 23 décembre 2026 et n’a détecté aucune menace.
+Microsoft Defender a analysé l’archive ZIP de 8,97 Go le 25 décembre 2026 et n’a détecté aucune menace.
 
-[Vérifier le ZIP sous Windows](VERIFICATION.md)
+[![VirusTotal : 0 détection sur 69](virustotal.svg)](https://www.virustotal.com/gui/file/cfda1a8f24df004abd6a8beee4fa381a0b25dd571f8472c2b49be4dc42b9dced) Exécutable du jeu · [Vérifier le ZIP sous Windows](VERIFICATION.md)
 
 ## Partager
 

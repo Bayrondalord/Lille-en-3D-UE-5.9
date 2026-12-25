@@ -1,3 +1,2 @@
-2cad5e404a2185c318664892fd4311e434894954d735af73ebdc4d78ea44decf  Lille-Souviens-toi-Portable-75-x64.zip
-8442c3d410c80316d362b1a4dec0b11de4ff9c97df31ce11f02f3a84d5355d2d  Lille-Portable-75/Lille-Souviens-toi.exe
-15eb731f2c01929ab8078f3d7666cf31e83f0d8e8d763f1f174b94e237021c37  Lille-Portable-75/Donnees/GrandPlaceLille_UE/Binaries/Win64/GrandPlaceLille_UE-Win64-Shipping.exe
+de7daccfcb43d9b570a42b8cb36159015f26e3a18af42bb661bf50fe42269f86  Lille-Souviens-toi-Portable-79-x64.zip
+cfda1a8f24df004abd6a8beee4fa381a0b25dd571f8472c2b49be4dc42b9dced  Lille-Portable-79/GrandPlaceLille_UE/Binaries/Win64/Lille-Souviens-toi.exe

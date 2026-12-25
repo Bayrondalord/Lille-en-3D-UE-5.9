@@ -10,7 +10,7 @@ Sauf autorisation écrite préalable, aucune permission n’est accordée pour :
 - renommer le jeu, remplacer sa marque ou ses crédits, ou le présenter comme sa propre création ;
 - extraire et réutiliser les photographies, modèles, textures, sons ou autres créations de BayronDesign dans un autre projet.
 
-Ces conditions préservent les droits prévus par la loi, les autorisations propres aux composants tiers et les droits des utilisateurs sur le contenu public du dépôt au titre des conditions de GitHub. Les mentions des composants tiers figurent dans `Donnees/NOTICES.txt` et `Donnees/Geist-OFL.txt`.
+Ces conditions préservent les droits prévus par la loi, les autorisations propres aux composants tiers et les droits des utilisateurs sur le contenu public du dépôt au titre des conditions de GitHub. Les mentions des composants tiers figurent dans `NOTICES.txt` et `Geist-OFL.txt`.
 
 Pour partager le jeu, utilisez https://bayrondesign.com/visitez-lille-en-3d/#experience-windows
 
